@@ -1,0 +1,440 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solvex AI | Never Miss Another Job Opportunity Again</title>
+  <meta name="description" content="Solvex AI installs a done-for-you system that instantly responds to missed calls and new leads so you book more jobs automatically." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandNavy: '#0B0F1A',
+            brandSlate: '#111827',
+            brandBlue: '#3B82F6',
+            brandGlow: '#60A5FA',
+            brandGray: '#9CA3AF'
+          },
+          boxShadow: {
+            glow: '0 0 30px rgba(96, 165, 250, 0.35)',
+            soft: '0 10px 35px rgba(0, 0, 0, 0.28)'
+          },
+          borderRadius: {
+            xl2: '1rem'
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" type="image/png" href="images/solvex-icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at 20% 5%, rgba(59, 130, 246, 0.16), transparent 32%), radial-gradient(circle at 80% 15%, rgba(96, 165, 250, 0.12), transparent 35%), #0B0F1A;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 700ms ease, transform 700ms ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .testimonial-track {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .testimonial-track::-webkit-scrollbar {
+      display: none;
+    }
+    .testimonial-card {
+      backdrop-filter: blur(18px);
+    }
+  </style>
+</head>
+<body class="text-white antialiased">
+  <header class="sticky top-0 z-50 backdrop-blur-xl bg-brandNavy/75 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#home" class="flex items-center">
+        <img src="images/solvex-wordmark.png" alt="Solvex AI" class="h-8 md:h-9 w-auto object-contain" />
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-brandGray">
+        <a href="#problem" class="hover:text-white transition">Problem</a>
+        <a href="#solution" class="hover:text-white transition">Solution</a>
+        <a href="#benefits" class="hover:text-white transition">Benefits</a>
+        <a href="solutions.html" class="hover:text-white transition">Solutions</a>
+        <a href="case-studies.html" class="hover:text-white transition">Case Studies</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </nav>
+      <a href="https://calendly.com/ethan-solvexai/30min" class="inline-flex items-center justify-center rounded-xl2 px-4 py-2 text-sm font-semibold bg-gradient-to-r from-brandBlue to-brandGlow hover:shadow-glow hover:scale-[1.03] transition">Book Demo</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="relative overflow-hidden pt-24 md:pt-32 pb-24 md:pb-32 px-6">
+      <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[38rem] h-[38rem] bg-brandBlue/20 blur-[130px] rounded-full pointer-events-none"></div>
+      <div class="max-w-4xl mx-auto text-center relative reveal">
+        <p class="inline-flex px-4 py-2 rounded-full border border-brandBlue/35 bg-brandBlue/10 text-brandGlow text-xs md:text-sm font-medium">Built for busy home service teams</p>
+        <h1 class="mt-6 text-4xl md:text-6xl font-extrabold tracking-tight leading-tight">Never Miss Another Job Opportunity Again</h1>
+        <p class="mt-6 text-lg md:text-xl text-brandGray max-w-3xl mx-auto">Solvex AI installs a system that instantly responds to missed calls and new leads so you book more jobs automatically.</p>
+        <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="https://calendly.com/ethan-solvexai/30min" class="inline-flex items-center justify-center rounded-2xl px-8 py-4 text-base font-semibold bg-gradient-to-r from-brandBlue to-brandGlow shadow-soft hover:shadow-glow hover:scale-[1.03] transition">Book a Free Demo</a>
+        </div>
+        <p class="mt-4 text-sm text-brandGray">No obligation. See how it works.</p>
+      </div>
+    </section>
+
+    <section id="problem" class="py-20 md:py-24 px-6 reveal">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl md:text-5xl font-bold tracking-tight">You're Losing Jobs Every Day (And Don’t Even Know It)</h2>
+        <div class="mt-10 grid md:grid-cols-2 gap-4">
+          <div class="p-5 rounded-2xl border border-white/10 bg-white/5 flex items-start gap-3">
+            <svg class="w-6 h-6 text-brandBlue mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M3 10l9-7 9 7v11a1 1 0 01-1 1h-6m-4 0H4a1 1 0 01-1-1V10z"/></svg>
+            <p class="text-brandGray">Missed calls = lost revenue</p>
+          </div>
+          <div class="p-5 rounded-2xl border border-white/10 bg-white/5 flex items-start gap-3">
+            <svg class="w-6 h-6 text-brandBlue mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <p class="text-brandGray">Slow responses = lost customers</p>
+          </div>
+          <div class="p-5 rounded-2xl border border-white/10 bg-white/5 flex items-start gap-3">
+            <svg class="w-6 h-6 text-brandBlue mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M12 8c-1.2 0-2 .8-2 2s.8 2 2 2 2 .8 2 2-.8 2-2 2m0-8V6m0 12v-2m8-4a8 8 0 11-16 0 8 8 0 0116 0z"/></svg>
+            <p class="text-brandGray">Paid ads going to waste</p>
+          </div>
+          <div class="p-5 rounded-2xl border border-white/10 bg-white/5 flex items-start gap-3">
+            <svg class="w-6 h-6 text-brandBlue mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <p class="text-brandGray">Leads slipping through the cracks</p>
+          </div>
+        </div>
+        <p class="mt-8 text-xl md:text-2xl font-bold">If you don’t respond instantly, someone else will.</p>
+      </div>
+    </section>
+
+    <section id="solution" class="py-20 md:py-24 px-6 reveal">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl md:text-5xl font-bold tracking-tight text-center">We Fix This With One Simple System</h2>
+        <p class="mt-5 text-center text-brandGray max-w-3xl mx-auto">We install a done-for-you AI system that works 24/7 to capture, qualify, and convert your leads.</p>
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div class="p-5 rounded-2xl border border-white/10 bg-brandSlate/70 shadow-soft">
+            <p class="text-brandGlow text-xs font-semibold">Step 1</p>
+            <h3 class="mt-2 font-semibold">Call comes in</h3>
+          </div>
+          <div class="p-5 rounded-2xl border border-white/10 bg-brandSlate/70 shadow-soft">
+            <p class="text-brandGlow text-xs font-semibold">Step 2</p>
+            <h3 class="mt-2 font-semibold">Missed</h3>
+          </div>
+          <div class="p-5 rounded-2xl border border-white/10 bg-brandSlate/70 shadow-soft">
+            <p class="text-brandGlow text-xs font-semibold">Step 3</p>
+            <h3 class="mt-2 font-semibold">Instant text response</h3>
+          </div>
+          <div class="p-5 rounded-2xl border border-white/10 bg-brandSlate/70 shadow-soft">
+            <p class="text-brandGlow text-xs font-semibold">Step 4</p>
+            <h3 class="mt-2 font-semibold">AI qualifies</h3>
+          </div>
+          <div class="p-5 rounded-2xl border border-white/10 bg-brandSlate/70 shadow-soft">
+            <p class="text-brandGlow text-xs font-semibold">Step 5</p>
+            <h3 class="mt-2 font-semibold">Appointment booked</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits" class="py-20 md:py-24 px-6 reveal">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl md:text-5xl font-bold tracking-tight text-center">What This Means For Your Business</h2>
+        <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <article class="p-6 rounded-2xl border border-white/10 bg-white/5 shadow-soft">
+            <svg class="w-6 h-6 text-brandBlue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M5 13l4 4L19 7"/></svg>
+            <h3 class="mt-3 font-semibold">More booked jobs</h3>
+            <p class="mt-2 text-brandGray text-sm">Convert inbound demand into real appointments faster.</p>
+          </article>
+          <article class="p-6 rounded-2xl border border-white/10 bg-white/5 shadow-soft">
+            <svg class="w-6 h-6 text-brandBlue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <h3 class="mt-3 font-semibold">Faster response times</h3>
+            <p class="mt-2 text-brandGray text-sm">Leads get an immediate reply, day or night.</p>
+          </article>
+          <article class="p-6 rounded-2xl border border-white/10 bg-white/5 shadow-soft">
+            <svg class="w-6 h-6 text-brandBlue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <h3 class="mt-3 font-semibold">No more missed opportunities</h3>
+            <p class="mt-2 text-brandGray text-sm">Every call and form gets captured automatically.</p>
+          </article>
+          <article class="p-6 rounded-2xl border border-white/10 bg-white/5 shadow-soft">
+            <svg class="w-6 h-6 text-brandBlue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M8 7V3m8 4V3m-9 8h10m-11 8h12a1 1 0 001-1V7a2 2 0 00-2-2H7a2 2 0 00-2 2v11a1 1 0 001 1z"/></svg>
+            <h3 class="mt-3 font-semibold">Less admin work</h3>
+            <p class="mt-2 text-brandGray text-sm">Automate repetitive lead follow-up tasks.</p>
+          </article>
+          <article class="p-6 rounded-2xl border border-white/10 bg-white/5 shadow-soft">
+            <svg class="w-6 h-6 text-brandBlue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M12 8c-1.2 0-2 .8-2 2s.8 2 2 2 2 .8 2 2-.8 2-2 2m0-8V6m0 12v-2m8-4a8 8 0 11-16 0 8 8 0 0116 0z"/></svg>
+            <h3 class="mt-3 font-semibold">Better ROI on your ads</h3>
+            <p class="mt-2 text-brandGray text-sm">Stop paying for clicks that never get contacted.</p>
+          </article>
+          <article class="p-6 rounded-2xl border border-white/10 bg-white/5 shadow-soft">
+            <svg class="w-6 h-6 text-brandBlue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M3 15a4 4 0 014-4h1a5 5 0 119.8 1.5A4.5 4.5 0 1117.5 21H7a4 4 0 01-4-4z"/></svg>
+            <h3 class="mt-3 font-semibold">Works 24/7</h3>
+            <p class="mt-2 text-brandGray text-sm">Your lead response system never sleeps.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 md:py-24 px-6 reveal">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl md:text-5xl font-bold tracking-tight text-center">What You Get</h2>
+        <div class="mt-12 rounded-3xl border border-white/15 bg-gradient-to-b from-white/10 to-white/5 p-8 md:p-12 shadow-soft">
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="rounded-2xl bg-brandNavy/60 border border-white/10 p-5">Missed call text-back system</div>
+            <div class="rounded-2xl bg-brandNavy/60 border border-white/10 p-5">Instant lead response (web + ads)</div>
+            <div class="rounded-2xl bg-brandNavy/60 border border-white/10 p-5">AI lead qualification</div>
+            <div class="rounded-2xl bg-brandNavy/60 border border-white/10 p-5">Appointment booking integration</div>
+            <div class="rounded-2xl bg-brandNavy/60 border border-white/10 p-5">Follow-up automation</div>
+            <div class="rounded-2xl bg-brandNavy/60 border border-white/10 p-5">Simple dashboard</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-20 md:py-24 px-6 reveal">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-3xl">
+            <p class="inline-flex px-4 py-2 rounded-full border border-brandBlue/35 bg-brandBlue/10 text-brandGlow text-xs md:text-sm font-medium">Trusted by service businesses</p>
+            <h2 class="mt-6 text-3xl md:text-5xl font-bold tracking-tight">What Businesses Are Saying</h2>
+            <p class="mt-5 text-lg text-brandGray">See how Solvex AI is helping service businesses respond faster, capture more leads, and book more revenue.</p>
+          </div>
+          <div class="flex items-center gap-3 self-start lg:self-auto">
+            <button type="button" class="testimonial-prev inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-white transition hover:border-brandBlue/60 hover:bg-brandBlue/10 hover:shadow-glow" aria-label="Previous testimonial">
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M12.5 15 7.5 10l5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="testimonial-next inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-white transition hover:border-brandBlue/60 hover:bg-brandBlue/10 hover:shadow-glow" aria-label="Next testimonial">
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m7.5 15 5-5-5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-12 relative">
+          <div class="pointer-events-none absolute inset-y-0 left-0 z-10 hidden w-20 bg-gradient-to-r from-brandNavy to-transparent md:block"></div>
+          <div class="pointer-events-none absolute inset-y-0 right-0 z-10 hidden w-20 bg-gradient-to-l from-brandNavy to-transparent md:block"></div>
+
+          <div class="testimonial-track flex gap-5 overflow-x-auto pb-4 scroll-smooth snap-x snap-mandatory">
+            <article class="testimonial-card min-w-[85%] sm:min-w-[65%] lg:min-w-[calc(33.333%-0.875rem)] rounded-3xl border border-white/10 bg-brandSlate/80 p-7 md:p-8 shadow-soft snap-start">
+              <div class="flex h-full flex-col">
+                <div class="flex items-center justify-between gap-4">
+                  <span class="inline-flex items-center rounded-full border border-brandBlue/30 bg-brandBlue/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-brandGlow">HVAC Contractor</span>
+                  <span class="text-4xl leading-none text-brandBlue/80">&ldquo;</span>
+                </div>
+                <p class="mt-6 text-base leading-7 text-white/90">Before this, we were missing calls all the time when our techs were out on jobs. Now every lead gets a response right away, and we&rsquo;re definitely booking more work from the same volume of calls.</p>
+                <div class="mt-8 border-t border-white/10 pt-5">
+                  <p class="font-semibold text-white">Mike Reynolds</p>
+                  <p class="mt-1 text-sm text-brandGray">NorthPeak HVAC</p>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card min-w-[85%] sm:min-w-[65%] lg:min-w-[calc(33.333%-0.875rem)] rounded-3xl border border-white/10 bg-brandSlate/80 p-7 md:p-8 shadow-soft snap-start">
+              <div class="flex h-full flex-col">
+                <div class="flex items-center justify-between gap-4">
+                  <span class="inline-flex items-center rounded-full border border-brandBlue/30 bg-brandBlue/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-brandGlow">Plumbing Company</span>
+                  <span class="text-4xl leading-none text-brandBlue/80">&ldquo;</span>
+                </div>
+                <p class="mt-6 text-base leading-7 text-white/90">We didn&rsquo;t realize how many leads we were losing until we fixed the follow-up. The system just keeps conversations going, and it&rsquo;s brought in way more jobs than we expected.</p>
+                <div class="mt-8 border-t border-white/10 pt-5">
+                  <p class="font-semibold text-white">Jason Miller</p>
+                  <p class="mt-1 text-sm text-brandGray">RapidRoot Plumbing</p>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card min-w-[85%] sm:min-w-[65%] lg:min-w-[calc(33.333%-0.875rem)] rounded-3xl border border-white/10 bg-brandSlate/80 p-7 md:p-8 shadow-soft snap-start">
+              <div class="flex h-full flex-col">
+                <div class="flex items-center justify-between gap-4">
+                  <span class="inline-flex items-center rounded-full border border-brandBlue/30 bg-brandBlue/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-brandGlow">Roofing Contractor</span>
+                  <span class="text-4xl leading-none text-brandBlue/80">&ldquo;</span>
+                </div>
+                <p class="mt-6 text-base leading-7 text-white/90">We&rsquo;re spending money on ads, so missing leads was frustrating. This made a noticeable difference almost immediately, way more responses and booked estimates.</p>
+                <div class="mt-8 border-t border-white/10 pt-5">
+                  <p class="font-semibold text-white">Derek Lawson</p>
+                  <p class="mt-1 text-sm text-brandGray">Summit Roofing Co.</p>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card min-w-[85%] sm:min-w-[65%] lg:min-w-[calc(33.333%-0.875rem)] rounded-3xl border border-white/10 bg-brandSlate/80 p-7 md:p-8 shadow-soft snap-start">
+              <div class="flex h-full flex-col">
+                <div class="flex items-center justify-between gap-4">
+                  <span class="inline-flex items-center rounded-full border border-brandBlue/30 bg-brandBlue/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-brandGlow">Med Spa</span>
+                  <span class="text-4xl leading-none text-brandBlue/80">&ldquo;</span>
+                </div>
+                <p class="mt-6 text-base leading-7 text-white/90">Our front desk used to get overwhelmed with inquiries. Now everything gets responded to instantly, and we&rsquo;re booking more consults without adding more staff.</p>
+                <div class="mt-8 border-t border-white/10 pt-5">
+                  <p class="font-semibold text-white">Emily Carter</p>
+                  <p class="mt-1 text-sm text-brandGray">LuxeSkin Aesthetics</p>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card min-w-[85%] sm:min-w-[65%] lg:min-w-[calc(33.333%-0.875rem)] rounded-3xl border border-white/10 bg-brandSlate/80 p-7 md:p-8 shadow-soft snap-start">
+              <div class="flex h-full flex-col">
+                <div class="flex items-center justify-between gap-4">
+                  <span class="inline-flex items-center rounded-full border border-brandBlue/30 bg-brandBlue/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-brandGlow">Fitness Studio</span>
+                  <span class="text-4xl leading-none text-brandBlue/80">&ldquo;</span>
+                </div>
+                <p class="mt-6 text-base leading-7 text-white/90">We had a lot of people asking about memberships but not following through. The follow-up automation helped convert more of those into actual signups.</p>
+                <div class="mt-8 border-t border-white/10 pt-5">
+                  <p class="font-semibold text-white">Brandon Lee</p>
+                  <p class="mt-1 text-sm text-brandGray">IronCore Fitness</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="testimonial-dots mt-8 flex items-center justify-center gap-2" aria-label="Testimonial pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-20 md:py-24 px-6 reveal">
+      <div class="max-w-4xl mx-auto text-center rounded-3xl border border-brandBlue/35 bg-gradient-to-b from-brandBlue/20 to-transparent p-10 md:p-14 shadow-glow">
+        <h2 class="text-3xl md:text-5xl font-bold tracking-tight">See How Many Jobs You're Missing</h2>
+        <p class="mt-4 text-brandGray">Takes less than 2 minutes to get started.</p>
+        <a href="https://calendly.com/ethan-solvexai/30min" class="mt-8 inline-flex items-center justify-center rounded-2xl px-8 py-4 text-base font-semibold bg-gradient-to-r from-brandBlue to-brandGlow hover:shadow-glow hover:scale-[1.03] transition">Book a Free Demo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 py-8 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-brandGray">
+      <a href="#home" class="flex items-center">
+        <img src="images/solvex-wordmark.png" alt="Solvex AI" class="h-8 w-auto object-contain" />
+      </a>
+      <div class="flex items-center gap-6">
+        <a href="#home" class="hover:text-white transition">Home</a>
+        <a href="solutions.html" class="hover:text-white transition">Solutions</a>
+        <a href="case-studies.html" class="hover:text-white transition">Case Studies</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </div>
+      <p>hello@solvexai.com</p>
+      <p>© 2026 Solvex AI. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    const testimonialTrack = document.querySelector('.testimonial-track');
+    const testimonialCards = Array.from(document.querySelectorAll('.testimonial-card'));
+    const testimonialPrev = document.querySelector('.testimonial-prev');
+    const testimonialNext = document.querySelector('.testimonial-next');
+    const testimonialDots = document.querySelector('.testimonial-dots');
+
+    if (testimonialTrack && testimonialCards.length && testimonialPrev && testimonialNext && testimonialDots) {
+      let activeIndex = 0;
+      let autoScroll;
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      testimonialCards.forEach((_, index) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'h-2.5 w-2.5 rounded-full bg-white/15 transition';
+        dot.setAttribute('aria-label', `Go to testimonial ${index + 1}`);
+        dot.addEventListener('click', () => scrollToCard(index));
+        testimonialDots.appendChild(dot);
+      });
+
+      const dotButtons = Array.from(testimonialDots.querySelectorAll('button'));
+
+      function updateDots(index) {
+        dotButtons.forEach((dot, dotIndex) => {
+          dot.className = dotIndex === index
+            ? 'h-2.5 w-8 rounded-full bg-gradient-to-r from-brandBlue to-brandGlow transition'
+            : 'h-2.5 w-2.5 rounded-full bg-white/15 transition';
+        });
+      }
+
+      function scrollToCard(index) {
+        activeIndex = index;
+        const card = testimonialCards[index];
+        const targetLeft = card.offsetLeft - testimonialTrack.offsetLeft;
+        testimonialTrack.scrollTo({
+          left: targetLeft,
+          behavior: prefersReducedMotion ? 'auto' : 'smooth'
+        });
+        updateDots(index);
+      }
+
+      function getNearestCardIndex() {
+        const trackLeft = testimonialTrack.getBoundingClientRect().left;
+        let nearestIndex = 0;
+        let smallestOffset = Number.POSITIVE_INFINITY;
+
+        testimonialCards.forEach((card, index) => {
+          const offset = Math.abs(card.getBoundingClientRect().left - trackLeft);
+          if (offset < smallestOffset) {
+            smallestOffset = offset;
+            nearestIndex = index;
+          }
+        });
+
+        return nearestIndex;
+      }
+
+      function stepCarousel(direction) {
+        const nextIndex = (activeIndex + direction + testimonialCards.length) % testimonialCards.length;
+        scrollToCard(nextIndex);
+      }
+
+      function startAutoScroll() {
+        if (prefersReducedMotion) return;
+        stopAutoScroll();
+        autoScroll = window.setInterval(() => {
+          stepCarousel(1);
+        }, 4800);
+      }
+
+      function stopAutoScroll() {
+        if (autoScroll) {
+          window.clearInterval(autoScroll);
+        }
+      }
+
+      testimonialPrev.addEventListener('click', () => stepCarousel(-1));
+      testimonialNext.addEventListener('click', () => stepCarousel(1));
+
+      testimonialTrack.addEventListener('scroll', () => {
+        window.requestAnimationFrame(() => {
+          activeIndex = getNearestCardIndex();
+          updateDots(activeIndex);
+        });
+      }, { passive: true });
+
+      testimonialTrack.addEventListener('mouseenter', stopAutoScroll);
+      testimonialTrack.addEventListener('mouseleave', startAutoScroll);
+      testimonialTrack.addEventListener('touchstart', stopAutoScroll, { passive: true });
+      testimonialTrack.addEventListener('touchend', startAutoScroll, { passive: true });
+      testimonialPrev.addEventListener('mouseenter', stopAutoScroll);
+      testimonialNext.addEventListener('mouseenter', stopAutoScroll);
+      testimonialPrev.addEventListener('mouseleave', startAutoScroll);
+      testimonialNext.addEventListener('mouseleave', startAutoScroll);
+
+      updateDots(activeIndex);
+      startAutoScroll();
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
